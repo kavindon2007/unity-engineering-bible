@@ -1,0 +1,83 @@
+# Example Unity Folder Tree
+
+```text
+Assets/
+  _Project/
+    Art/
+      Characters/
+      Environments/
+      Props/
+      UI/
+    Audio/
+      Music/
+      SFX/
+      Mixers/
+    Code/
+      Core/
+        Events/
+        Lifetime/
+        Saving/
+        SceneFlow/
+      Domain/
+        Inventory/
+        Quests/
+        Dialogue/
+        Evidence/
+      Application/
+        Inventory/
+        Quests/
+        Dialogue/
+        Evidence/
+      Gameplay/
+        Player/
+        AI/
+        Interaction/
+        Puzzles/
+      Presentation/
+        UI/
+        Audio/
+        Camera/
+        Animation/
+      Infrastructure/
+        SaveFiles/
+        Addressables/
+        Platform/
+      UnityAdapters/
+        Installers/
+        SceneBindings/
+        Input/
+      Shared/
+        Extensions/
+        Utilities/
+      Tests/
+        EditMode/
+        PlayMode/
+    Content/
+      Items/
+      Quests/
+      Dialogue/
+      Evidence/
+      Characters/
+      AudioEvents/
+    Prefabs/
+      Player/
+      NPCs/
+      Interactables/
+      UI/
+      VFX/
+    Scenes/
+      Boot.unity
+      MainMenu.unity
+      Persistent.unity
+      Levels/
+    Settings/
+      Input/
+      Addressables/
+      RenderPipeline/
+    UI/
+      Documents/
+      Sprites/
+```
+
+Use this as a starting point, not a law. A smaller game should collapse folders until the structure feels useful.
+

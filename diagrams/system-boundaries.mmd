@@ -1,0 +1,13 @@
+flowchart TD
+    Input["Input Adapter"] --> App["Application Services"]
+    Scene["Scene MonoBehaviours"] --> App
+    App --> Domain["Domain Models And Rules"]
+    App --> Events["Event Bus"]
+    Events --> UI["UI Presenters"]
+    Events --> Audio["Audio Service"]
+    Events --> Camera["Camera Feedback"]
+    App --> Save["Save Repository Interface"]
+    Infra["Infrastructure: Files, Addressables, SDKs"] --> App
+    Data["ScriptableObject Definitions"] --> App
+    UI --> App
+
